@@ -1,0 +1,45 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JAGA-11345 · Яга</title><link rel="stylesheet" href="style.css?v=18">
+<body><main><div id="outerSplit" title="Изменить ширину карточки"></div><header id="head"></header><section id="layout"><section id="task" aria-labelledby="settingsTitle">
+  <div class="settingsCard">
+    <h1 id="settingsTitle">Настройки комментариев</h1>
+    <fieldset id="inputBackground">
+      <legend>Цвет фона поля ввода</legend>
+      <div class="colorOptions">
+        <label><input type="radio" name="inputBackground" value="gray" checked><span>Серый</span></label>
+        <label><input type="radio" name="inputBackground" value="white"><span>Белый</span></label>
+      </div>
+    </fieldset>
+    <fieldset id="commentStyle">
+      <legend>Стиль комментариев</legend>
+      <div class="colorOptions">
+        <label><input type="radio" name="commentStyle" value="below" checked><span>Под текстом</span></label>
+        <label><input type="radio" name="commentStyle" value="inline"><span>После ФИО</span></label>
+        <label><input type="radio" name="commentStyle" value="flush"><span>После ФИО без отступа</span></label>
+      </div>
+    </fieldset>
+    <label class="gapSetting">
+      <input type="checkbox" role="switch" id="gapToggle" checked>
+      <span>Белая полоска над полем ввода · 8 px</span>
+    </label>
+    <fieldset id="actionStyle">
+      <legend>Действия с комментарием</legend>
+      <div class="colorOptions">
+        <label><input type="radio" name="actionStyle" value="menu" checked><span>Троеточие</span></label>
+        <label><input type="radio" name="actionStyle" value="floating"><span>Всплывающая панель</span></label>
+      </div>
+    </fieldset>
+    <fieldset id="mentionStyle">
+      <legend>Список людей при вводе @</legend>
+      <div class="colorOptions">
+        <label><input type="radio" name="mentionStyle" value="compact" checked><span>Компактный</span></label>
+        <label><input type="radio" name="mentionStyle" value="figma"><span>Как в Figma</span></label>
+      </div>
+    </fieldset>
+  </div>
+</section>
+<div id="split" role="separator" tabindex="0" aria-orientation="vertical" aria-label="Ширина комментариев" title="Потяните для изменения ширины. Двойной щелчок — сброс"><i></i></div>
+<aside><div id="top"></div><div id="pin"></div><div id="feed"></div>
+<div id="composerGap" aria-hidden="true"></div><div id="composer"><div id="context"></div><div id="editor" role="textbox" aria-multiline="true" aria-label="Комментарий" contenteditable="true" data-placeholder="Введите комментарий..."></div><div id="files"></div><div id="toolbar"></div></div></aside><nav></nav></section></main>
+<button hidden id="leaveDemo"></button><div id="sub" hidden></div><div id="tip" hidden></div><div id="linkbox" hidden></div><div id="menu" hidden></div><dialog></dialog><input id="upload" type="file" multiple hidden><div id="toast" role="status" hidden></div>
+<script src="icons.js"></script><script src="figma.js"></script><script src="app.js?v=18"></script></body></html>
